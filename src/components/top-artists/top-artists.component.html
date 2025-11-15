@@ -1,0 +1,14 @@
+<div class="bg-[#121212] rounded-lg p-6 shadow-lg">
+  <h2 class="text-2xl font-bold text-white mb-4">Top Artists</h2>
+  <ul class="space-y-4">
+    @for (artist of artists(); track artist.id) {
+      <li class="flex items-center gap-4">
+        <img [ngSrc]="artist.imageUrl" [alt]="artist.name" width="64" height="64" class="rounded-full w-16 h-16 object-cover" priority>
+        <div>
+          <p class="font-semibold text-white text-lg">{{ artist.name }}</p>
+          <p class="text-gray-400 text-sm capitalize">{{ artist.genre }}</p>
+        </div>
+      </li>
+    }
+  </ul>
+</div>

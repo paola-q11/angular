@@ -1,0 +1,27 @@
+<div class="p-4 sm:p-6 md:p-8 bg-black min-h-screen">
+  <header class="mb-8">
+    <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight">Your 2024 Wrap-Up</h1>
+    <p class="text-gray-400 mt-2">Here's what you've been listening to.</p>
+  </header>
+
+  @if (loading()) {
+    <div class="flex justify-center items-center h-64">
+      <div class="animate-spin rounded-full h-16 w-16 border-t-2 border-b-2 border-green-500"></div>
+    </div>
+  } @else {
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      
+      <div class="lg:col-span-2">
+        <app-top-tracks [tracks]="topTracks()" />
+      </div>
+
+      <div class="lg:col-span-1">
+        <div class="flex flex-col gap-8">
+          <app-top-artists [artists]="topArtists()" />
+          <app-audio-features [features]="audioFeatures()" />
+        </div>
+      </div>
+
+    </div>
+  }
+</div>

@@ -1,0 +1,29 @@
+{
+  "topTracks": [
+    { "id": "1", "name": "Blinding Lights", "artist": "The Weeknd", "albumArtUrl": "https://picsum.photos/seed/track1/128", "duration_ms": 200000 },
+    { "id": "2", "name": "As It Was", "artist": "Harry Styles", "albumArtUrl": "https://picsum.photos/seed/track2/128", "duration_ms": 167303 },
+    { "id": "3", "name": "Levitating", "artist": "Dua Lipa", "albumArtUrl": "https://picsum.photos/seed/track3/128", "duration_ms": 203064 },
+    { "id": "4", "name": "good 4 u", "artist": "Olivia Rodrigo", "albumArtUrl": "https://picsum.photos/seed/track4/128", "duration_ms": 178147 },
+    { "id": "5", "name": "STAY", "artist": "The Kid LAROI, Justin Bieber", "albumArtUrl": "https://picsum.photos/seed/track5/128", "duration_ms": 141800 },
+    { "id": "6", "name": "Peaches", "artist": "Justin Bieber", "albumArtUrl": "https://picsum.photos/seed/track6/128", "duration_ms": 198082 },
+    { "id": "7", "name": "MONTERO (Call Me By Your Name)", "artist": "Lil Nas X", "albumArtUrl": "https://picsum.photos/seed/track7/128", "duration_ms": 137813 },
+    { "id": "8", "name": "Heat Waves", "artist": "Glass Animals", "albumArtUrl": "https://picsum.photos/seed/track8/128", "duration_ms": 238805 },
+    { "id": "9", "name": "Save Your Tears", "artist": "The Weeknd", "albumArtUrl": "https://picsum.photos/seed/track9/128", "duration_ms": 215627 },
+    { "id": "10", "name": "drivers license", "artist": "Olivia Rodrigo", "albumArtUrl": "https://picsum.photos/seed/track10/128", "duration_ms": 242013 }
+  ],
+  "topArtists": [
+    { "id": "1", "name": "Drake", "genre": "Hip Hop", "imageUrl": "https://picsum.photos/seed/artist1/200" },
+    { "id": "2", "name": "Taylor Swift", "genre": "Pop", "imageUrl": "https://picsum.photos/seed/artist2/200" },
+    { "id": "3", "name": "Bad Bunny", "genre": "Reggaeton", "imageUrl": "https://picsum.photos/seed/artist3/200" },
+    { "id": "4", "name": "The Weeknd", "genre": "R&B", "imageUrl": "https://picsum.photos/seed/artist4/200" },
+    { "id": "5", "name": "Olivia Rodrigo", "genre": "Pop", "imageUrl": "https://picsum.photos/seed/artist5/200" }
+  ],
+  "audioFeatures": {
+    "danceability": 0.76,
+    "energy": 0.68,
+    "valence": 0.52,
+    "acousticness": 0.21,
+    "instrumentalness": 0.03,
+    "speechiness": 0.09
+  }
+}

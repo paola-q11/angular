@@ -1,0 +1,5 @@
+{
+  "name": "Copy of My Spotify Wrap-Up",
+  "description": "An application to visualize your Spotify listening habits for the year, showing your top artists, top tracks, and audio feature analysis. This version uses mock data for demonstration.",
+  "requestFramePermissions": []
+}
